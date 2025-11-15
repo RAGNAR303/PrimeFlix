@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+body {
+    background: linear-gradient(#000000b6, #000000b6), url("./assets/walpaper.jpg") center;
+    background-attachment: fixed;
+}
